@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #FBF8F4;
+  --charcoal: #1F1F22;
+  --blush: #E7B9C6;
+  --lavender: #BDB5E8;
+  --gold: #C8A66A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 15% 10%, rgba(231, 185, 198, 0.22), transparent 60%),
+    radial-gradient(900px 600px at 85% 15%, rgba(189, 181, 232, 0.22), transparent 55%),
+    radial-gradient(900px 700px at 55% 90%, rgba(200, 166, 106, 0.10), transparent 55%),
+    var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--font-inter), system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+::selection {
+  background: rgba(231, 185, 198, 0.55);
+}
